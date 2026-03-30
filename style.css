@@ -76,11 +76,7 @@ h1 { font-weight: 700; color: #2c3e50; letter-spacing: 0.05em; }
 .legend-badge.unregistered { background: var(--unregistered-color); }
 .legend-badge.problem { background: repeating-linear-gradient(45deg, #fff, #fff 2px, #ffebee 2px, #ffebee 4px); border: 2px solid var(--danger-color); }
 
-/* クラスレイアウト */
-.classroom-wrapper {
-    display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; width: 100%; max-width: 1200px;
-    padding: 0 15px; /* スマホで端にピッタリくっつかないように余白追加 */
-}
+classroom-wrapper
 .seat-map-container {
     background: var(--card-bg); padding: 20px; border-radius: var(--radius);
     box-shadow: var(--shadow); flex: 1; 
